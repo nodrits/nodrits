@@ -1,0 +1,42 @@
+name: Profile cards
+on:
+  schedule: [{cron: '0 0 * * *'}]   # daily
+  workflow_dispatch: {}
+  push: {paths: ['profile/**']}
+permissions: {contents: write}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install fonttools pillow
+      # Fonts ARE committed in profile/fonts/ (4 woff2 files, verified live
+      # 1 Dec 2026) so the build works even if unpkg is down; re-download
+      # only any file that is missing, and never fail the build over it.
+      - name: Download fonts (only if missing)
+        run: |
+          mkdir -p profile/fonts
+          base="https://unpkg.com"
+          for f in bricolage-grotesque-latin-500-normal.woff2 \
+                   bricolage-grotesque-latin-700-normal.woff2 \
+                   bricolage-grotesque-latin-800-normal.woff2; do
+            [ -s "profile/fonts/$f" ] || curl -fsSL -o "profile/fonts/$f" \
+              "$base/@fontsource/bricolage-grotesque@5.3.0/files/$f" \
+              || echo "warn: could not download $f"
+          done
+          f=fragment-mono-latin-400-normal.woff2
+          [ -s "profile/fonts/$f" ] || curl -fsSL -o "profile/fonts/$f" \
+            "$base/@fontsource/fragment-mono@5.3.0/files/$f" \
+            || echo "warn: could not download $f"
+      - run: python3 profile/render.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FONTS_DIR: profile/fonts
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add profile/cards
+          git diff --cached --quiet || git commit -m "chore: regenerate profile cards"
+          git push
