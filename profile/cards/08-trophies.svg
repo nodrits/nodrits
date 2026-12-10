@@ -27,10 +27,10 @@
 <path d="M 109 242 C 85 242 85 268 106 270" fill="none" stroke="url(#metal-silver)" stroke-width="6" stroke-linecap="round"/><path d="M 169 242 C 193 242 193 268 172 270" fill="none" stroke="url(#metal-silver)" stroke-width="6" stroke-linecap="round"/><path d="M 109 235 L 169 235 C 169 266 159 288 139 288 C 119 288 109 266 109 235 Z" fill="url(#metal-silver)"/><rect x="107" y="226" width="64" height="9" rx="4.5" fill="url(#metal-silver)"/><text x="139" y="266" font-family="Fragment Mono" font-size="10" fill="#1D1918" opacity="0.8" text-anchor="middle" letter-spacing="1">SILVER</text><rect x="134" y="288" width="10" height="14" fill="url(#metal-silver)"/><rect x="120" y="302" width="38" height="7" rx="3" fill="url(#metal-silver)"/><rect x="114" y="309" width="50" height="8" rx="3.5" fill="url(#metal-silver)"/>
 </g>
 <polygon points="85,336 139,322 193,336 139,350" fill="#2A2D33" stroke="#26292E" stroke-width="1"/><polygon points="85,336 139,350 139,376 85,362" fill="#1C1E22" stroke="#26292E" stroke-width="1"/><polygon points="193,336 139,350 139,376 193,362" fill="#23262B" stroke="#26292E" stroke-width="1"/>
-<text x="139" y="408" font-family="Bricolage Grotesque" font-weight="800" font-size="26" fill="#F3EEE6" text-anchor="middle">2,997</text>
+<text x="139" y="408" font-family="Bricolage Grotesque" font-weight="800" font-size="26" fill="#F3EEE6" text-anchor="middle">2,999</text>
 <rect x="87" y="420" width="104" height="6" rx="3" fill="#26292E"/>
-<rect x="87" y="420" width="103.9" height="6" rx="3" fill="#E8ECF1"/>
-<text x="139" y="446" font-family="Fragment Mono" font-size="11" fill="#A29C94" text-anchor="middle">Commits · 2,997</text>
+<rect x="87" y="420" width="104.0" height="6" rx="3" fill="#E8ECF1"/>
+<text x="139" y="446" font-family="Fragment Mono" font-size="11" fill="#A29C94" text-anchor="middle">Commits · 2,999</text>
 <polygon points="300,108 312,108 364,322 248,322" fill="url(#spot)" opacity="0.35"/>
 <g class="drift1">
 <ellipse cx="306" cy="330" rx="58" ry="9" fill="#F0C08A" opacity="0.22"/>
