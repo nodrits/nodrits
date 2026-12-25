@@ -14,7 +14,7 @@
 <line x1="432" y1="118" x2="432" y2="252" stroke="#26292E" stroke-width="1"/>
 <line x1="848" y1="118" x2="848" y2="252" stroke="#26292E" stroke-width="1"/>
 <text x="48" y="128" font-family="Fragment Mono" font-size="16" letter-spacing="2" fill="#A29C94">TOTAL CONTRIBUTIONS</text>
-<text x="48" y="208" font-family="Bricolage Grotesque" font-weight="800" font-size="64" fill="#F3EEE6">3,322</text>
+<text x="48" y="208" font-family="Bricolage Grotesque" font-weight="800" font-size="64" fill="#F3EEE6">3,323</text>
 <text x="48" y="244" font-family="Fragment Mono" font-size="14" fill="#A29C94">in the last year</text>
 <text x="464" y="128" font-family="Fragment Mono" font-size="16" letter-spacing="2" fill="#A29C94">CURRENT STREAK</text>
 <circle cx="516" cy="186" r="46" fill="none" stroke="#26292E" stroke-width="5"/>
